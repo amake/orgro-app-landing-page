@@ -7,7 +7,7 @@ include_in_header: true
 # Changelog
 
 ### `Latest`
-# **Version 2.7.5**
+# **Version 2.7.6**
 - Customize when you receive agenda notifications
 - Choose a file to capture to with file picker
 - Updated Ukrainian localization
